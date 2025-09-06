@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<full-backup-content>
+    <!-- Exclude model files from backup -->
+    <exclude domain="file" path="assets/microplastic_fp16.tflite" />
+    <exclude domain="file" path="assets/microplastic_int8.tflite" />
+    <exclude domain="file" path="assets/microplastic_fp16.json" />
+    <exclude domain="file" path="assets/microplastic_int8.json" />
+    <exclude domain="file" path="assets/labels.txt" />
+</full-backup-content>
